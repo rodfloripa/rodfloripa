@@ -214,9 +214,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P106 - Ontologia Explicada](https://github.com/rodfloripa/Projeto106)
 
-Em breve:
-
 [P107 - Agente com Confiabilidade](https://github.com/rodfloripa/Projeto107)
+
+Em breve:
 
 [P108 - SUTVA Explicado](https://github.com/rodfloripa/Projeto108)
 
