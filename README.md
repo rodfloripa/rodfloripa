@@ -212,9 +212,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P105 - Cópula Explicada](https://github.com/rodfloripa/Projeto105)
 
-Em breve:
-
 [P106 - Ontologia Explicada](https://github.com/rodfloripa/Projeto106)
+
+Em breve:
 
 [P107 - Agente com Confiabilidade](https://github.com/rodfloripa/Projeto107)
 
