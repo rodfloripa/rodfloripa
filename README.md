@@ -216,7 +216,7 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P107 - Agente com Confiabilidade](https://github.com/rodfloripa/Projeto107)
 
-[P108 - SUTVA Explicado](https://github.com/rodfloripa/Projeto108)
+[P108 - CUPED Explicado](https://github.com/rodfloripa/Projeto108)
 
 Em breve:
 
