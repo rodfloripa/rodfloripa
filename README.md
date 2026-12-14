@@ -220,13 +220,13 @@ Em breve:
 
 [P108 - SUTVA Explicado](https://github.com/rodfloripa/Projeto108)
 
-[P109 - Clustering spectral](https://github.com/rodfloripa/Projeto109)
+[P109 - Clustering Edpectral](https://github.com/rodfloripa/Projeto109)
 
 [P110 - Validando .env](https://github.com/rodfloripa/Projeto110)
 
-[P111 - Regras de negócio com Z3](https://github.com/rodfloripa/Projeto111)
+[P111 - Regras de Negócio com Z3](https://github.com/rodfloripa/Projeto111)
 
-[P112 - Classificação de crédito com Transformers](https://github.com/rodfloripa/Projeto112)
+[P112 - Classificação de Crédito com Transformers](https://github.com/rodfloripa/Projeto112)
 
 [P113 - Monitorado Agentes ](https://github.com/rodfloripa/Projeto116)
 
