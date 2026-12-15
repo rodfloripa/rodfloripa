@@ -222,9 +222,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P110 - Modelo para Projetos de IA](https://github.com/rodfloripa/Projeto110)
 
-Em breve:
-
 [P111 - Regras de Negócio com Z3](https://github.com/rodfloripa/Projeto111)
+
+Em breve:
 
 [P112 - Classificação de Crédito com Transformers](https://github.com/rodfloripa/Projeto112)
 
