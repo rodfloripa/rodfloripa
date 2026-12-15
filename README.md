@@ -223,7 +223,7 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 Em breve:
 
 
-[P110 - Validando .env](https://github.com/rodfloripa/Projeto110)
+[P110 - Modelo para Projetos de IA](https://github.com/rodfloripa/Projeto110)
 
 [P111 - Regras de Negócio com Z3](https://github.com/rodfloripa/Projeto111)
 
