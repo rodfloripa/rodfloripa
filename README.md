@@ -220,10 +220,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P109 - Clustering Espectral](https://github.com/rodfloripa/Projeto109)
 
-Em breve:
-
-
 [P110 - Modelo para Projetos de IA](https://github.com/rodfloripa/Projeto110)
+
+Em breve:
 
 [P111 - Regras de Negócio com Z3](https://github.com/rodfloripa/Projeto111)
 
