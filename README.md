@@ -218,9 +218,10 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P108 - CUPED Otimizando Testes AB](https://github.com/rodfloripa/Projeto108)
 
+[P109 - Clustering Espectral](https://github.com/rodfloripa/Projeto109)
+
 Em breve:
 
-[P109 - Clustering Espectral](https://github.com/rodfloripa/Projeto109)
 
 [P110 - Validando .env](https://github.com/rodfloripa/Projeto110)
 
