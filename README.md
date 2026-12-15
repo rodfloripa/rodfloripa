@@ -220,7 +220,7 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 Em breve:
 
-[P109 - Clustering Edpectral](https://github.com/rodfloripa/Projeto109)
+[P109 - Clustering Espectral](https://github.com/rodfloripa/Projeto109)
 
 [P110 - Validando .env](https://github.com/rodfloripa/Projeto110)
 
