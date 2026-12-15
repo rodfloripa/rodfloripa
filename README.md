@@ -228,9 +228,9 @@ Em breve:
 
 [P112 - Classificação de Crédito com Transformers](https://github.com/rodfloripa/Projeto112)
 
-[P113 - Monitorado Agentes ](https://github.com/rodfloripa/Projeto116)
+[P113 - Monitorado Agentes ](https://github.com/rodfloripa/Projeto113)
 
-[P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto117)
+[P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
 
 Não acabou ainda! Veja mais 6 Repositórios abaixo
 
