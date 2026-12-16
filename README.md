@@ -224,9 +224,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P111 - Regras de Negócio com Z3](https://github.com/rodfloripa/Projeto111)
 
-Em breve:
-
 [P112 - Classificação de Crédito com Transformers](https://github.com/rodfloripa/Projeto112)
+
+Em breve:
 
 [P113 - Monitorado Agentes ](https://github.com/rodfloripa/Projeto113)
 
