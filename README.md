@@ -232,6 +232,8 @@ Em breve:
 
 [P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
 
+P114 - Não Exponha Seu Cliente: Como Testar Agentes de IA com Simulação](https://github.com/rodfloripa/Projeto115)
+
 Não acabou ainda! Veja mais 6 Repositórios abaixo
 
 
