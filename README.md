@@ -228,7 +228,7 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 Em breve:
 
-[P113 - Monitorado Agentes ](https://github.com/rodfloripa/Projeto113)
+[P113 - Monitorando Agentes ](https://github.com/rodfloripa/Projeto113)
 
 [P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
 
