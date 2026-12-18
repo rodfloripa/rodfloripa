@@ -226,9 +226,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P112 - Classificação de Crédito com Transformers](https://github.com/rodfloripa/Projeto112)
 
-Em breve:
-
 [P113 - Monitorando Agentes ](https://github.com/rodfloripa/Projeto113)
+
+Em breve:
 
 [P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
 
