@@ -226,7 +226,7 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P112 - Classificação de Crédito com Transformers](https://github.com/rodfloripa/Projeto112)
 
-[P113 - Monitorando Agentes ](https://github.com/rodfloripa/Projeto113)
+[P113 - Monitorando Agentes com OpenTelemetry](https://github.com/rodfloripa/Projeto113)
 
 Em breve:
 
