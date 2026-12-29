@@ -230,7 +230,7 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
 
-[P115 - Não Exponha Seu Cliente: Como Testar Agentes de IA com Simulação](https://github.com/rodfloripa/Projeto115)
+[P115 - Não Exponha Seu Cliente: Como Testar Agentes de Atendimento  com Simulação](https://github.com/rodfloripa/Projeto115)
 
 Em breve:
 
