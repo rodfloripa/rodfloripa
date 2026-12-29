@@ -230,9 +230,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
 
-Em breve:
-
 [P115 - Não Exponha Seu Cliente: Como Testar Agentes de IA com Simulação](https://github.com/rodfloripa/Projeto115)
+
+Em breve:
 
 [P116 -Titanic no Databricks](https://github.com/rodfloripa/Projeto116)
 
