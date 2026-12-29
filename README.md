@@ -228,9 +228,9 @@ implantação no AWS](https://github.com/rodfloripa/Projeto12)
 
 [P113 - Monitorando Agentes com OpenTelemetry](https://github.com/rodfloripa/Projeto113)
 
-Em breve:
-
 [P114 - DSPy na Otimização de Prompt](https://github.com/rodfloripa/Projeto114)
+
+Em breve:
 
 [P115 - Não Exponha Seu Cliente: Como Testar Agentes de IA com Simulação](https://github.com/rodfloripa/Projeto115)
 
