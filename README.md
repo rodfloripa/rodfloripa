@@ -238,6 +238,7 @@ Em breve:
 
 [P117- Agente Determinístico](https://github.com/rodfloripa/Projeto117)
 
+[P118- Monitoramento Melhorado de Agentes](https://github.com/rodfloripa/Projeto118)
 
 Não acabou ainda! Veja mais 6 Repositórios abaixo
 
